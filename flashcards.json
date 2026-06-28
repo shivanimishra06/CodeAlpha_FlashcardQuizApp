@@ -1,0 +1,38 @@
+[
+    {
+        "question": "What is the capital of India?",
+        "answer": "New Delhi"
+    },
+    {
+        "question": "Who developed Python?",
+        "answer": "Guido van Rossum"
+    },
+    {
+        "question": "python is which type of  language",
+        "answer": "it is highly interpretable"
+    },
+    {
+        "question": "capital of india",
+        "answer": "delhi"
+    },
+    {
+        "question": "Libraries of python are",
+        "answer": "Numpy,Pandas,MatPlotlib,Seaborn"
+    },
+    {
+        "question": "power bi uses",
+        "answer": "dashboards"
+    },
+    {
+        "question": "power bi uses",
+        "answer": "dashboards"
+    },
+    {
+        "question": "power bi uses",
+        "answer": "dashboards"
+    },
+    {
+        "question": "python has ",
+        "answer": "polymorphism concept"
+    }
+]
